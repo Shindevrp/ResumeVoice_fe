@@ -9,6 +9,7 @@ coverage/
 *.tsbuildinfo
 .vite/
 
+
 # Environment files (keep the example)
 .env
 .env.*
